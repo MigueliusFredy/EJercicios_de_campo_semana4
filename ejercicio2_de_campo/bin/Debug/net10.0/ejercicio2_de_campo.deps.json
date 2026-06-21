@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ejercicio2_de_campo/1.0.0": {
+        "runtime": {
+          "ejercicio2_de_campo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ejercicio2_de_campo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

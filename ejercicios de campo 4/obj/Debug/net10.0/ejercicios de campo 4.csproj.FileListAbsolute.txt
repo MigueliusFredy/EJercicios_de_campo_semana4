@@ -1,0 +1,14 @@
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\bin\Debug\net10.0\ejercicios de campo 4.exe
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\bin\Debug\net10.0\ejercicios de campo 4.deps.json
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\bin\Debug\net10.0\ejercicios de campo 4.runtimeconfig.json
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\bin\Debug\net10.0\ejercicios de campo 4.dll
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\bin\Debug\net10.0\ejercicios de campo 4.pdb
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\obj\Debug\net10.0\ejercicios de campo 4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\obj\Debug\net10.0\ejercicios de campo 4.AssemblyInfoInputs.cache
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\obj\Debug\net10.0\ejercicios de campo 4.AssemblyInfo.cs
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\obj\Debug\net10.0\ejercicios de campo 4.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\obj\Debug\net10.0\ejercicios de campo 4.dll
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\obj\Debug\net10.0\refint\ejercicios de campo 4.dll
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\obj\Debug\net10.0\ejercicios de campo 4.pdb
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\obj\Debug\net10.0\ejercicios de campo 4.genruntimeconfig.cache
+C:\Users\USUARIO.DESKTOP-S799812\Desktop\Actividades\ejercicios de campo 4\ejercicios de campo 4\obj\Debug\net10.0\ref\ejercicios de campo 4.dll
